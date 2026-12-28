@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Top-10 Lists — Mahdi Salmani</title>
+  <meta name="description" content="A few top-10 lists, outside of research." />
+  <meta name="color-scheme" content="dark light" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script>
+    document.documentElement.setAttribute(
+      'data-theme',
+      localStorage.getItem('theme') === 'light' ? 'light' : 'dark'
+    );
+  </script>
+</head>
+<body>
+
+  <div class="page">
+
+    <header class="topbar">
+      <div class="brand">
+        <a class="mark" href="index.html">
+          <span class="mark__one">Mahdi</span> <span class="mark__two">Salmani</span>
+        </a>
+        <p class="brand__legal">Mahdi Salmani Salehabadi</p>
+      </div>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html#hero">About</a>
+        <a href="index.html#about">Personal</a>
+        <a href="index.html#research">Research</a>
+        <a href="assets/cv.pdf" class="nav__resume">Resume</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light / dark theme">
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4.2"/>
+            <path d="M12 2.5v2.4M12 19.1v2.4M4.22 4.22l1.7 1.7M18.08 18.08l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.22 19.78l1.7-1.7M18.08 5.92l1.7-1.7"/>
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- favorites hero -->
+      <section class="favhero">
+        <h1 class="display favhero__title">Top-10 Lists</h1>
+        <p class="lede">
+          A running list of top 10s, updated whenever I feel strongly enough
+          about something to rank it.
+        </p>
+      </section>
+
+      <!-- category: anime -->
+      <section class="block">
+        <h2 class="eyebrow">
+          <span class="eyebrow__text">Anime</span>
+          <span class="eyebrow__rule"></span>
+        </h2>
+        <ol class="top10">
+          <li><span class="top10__rank">01</span><span class="top10__item">Attack on Titan</span></li>
+          <li><span class="top10__rank">02</span><span class="top10__item">Fullmetal Alchemist: Brotherhood</span></li>
+          <li><span class="top10__rank">03</span><span class="top10__item">Erased</span></li>
+          <li><span class="top10__rank">04</span><span class="top10__item">Your Lie in April</span></li>
+          <li><span class="top10__rank">05</span><span class="top10__item">Code Geass</span></li>
+          <li><span class="top10__rank">06</span><span class="top10__item">The Promised Neverland (Season 1)</span></li>
+          <li><span class="top10__rank">07</span><span class="top10__item">Mob Psycho 100</span></li>
+          <li><span class="top10__rank">08</span><span class="top10__item">Kaguya-sama: Love Is War</span></li>
+          <li><span class="top10__rank">09</span><span class="top10__item">Chainsaw Man</span></li>
+          <li><span class="top10__rank">10</span><span class="top10__item">86</span></li>
+        </ol>
+      </section>
+
+      <!-- category: classical -->
+      <section class="block">
+        <h2 class="eyebrow">
+          <span class="eyebrow__text">Classical Pieces</span>
+          <span class="eyebrow__rule"></span>
+        </h2>
+        <ol class="top10">
+          <li><span class="top10__rank">01</span><span class="top10__item">Chopin, Nocturne Op. 55 No. 1</span></li>
+          <li><span class="top10__rank">02</span><span class="top10__item">Liszt, La Campanella</span></li>
+          <li><span class="top10__rank">03</span><span class="top10__item">Beethoven, Moonlight Sonata</span></li>
+          <li><span class="top10__rank">04</span><span class="top10__item">Chopin, Ballade</span></li>
+          <li><span class="top10__rank">05</span><span class="top10__item">Bach, Chaconne</span></li>
+          <li><span class="top10__rank">06</span><span class="top10__item">Bach, Toccata</span></li>
+          <li><span class="top10__rank">07</span><span class="top10__item">Schubert, Sonata No. 20: II. Andantino</span></li>
+          <li><span class="top10__rank">08</span><span class="top10__item">Vivaldi, Winter</span></li>
+          <li><span class="top10__rank">09</span><span class="top10__item">Albinoni, Adagio in G Minor</span></li>
+          <li><span class="top10__rank">10</span><span class="top10__item">Tárrega, Oremus</span></li>
+        </ol>
+      </section>
+
+      <!-- category: games -->
+      <section class="block">
+        <h2 class="eyebrow">
+          <span class="eyebrow__text">Video Games</span>
+          <span class="eyebrow__rule"></span>
+        </h2>
+        <ol class="top10">
+          <li><span class="top10__rank">01</span><span class="top10__item">Elden Ring</span></li>
+          <li><span class="top10__rank">02</span><span class="top10__item">Final Fantasy 7</span></li>
+          <li><span class="top10__rank">03</span><span class="top10__item">Resident Evil 4</span></li>
+          <li><span class="top10__rank">04</span><span class="top10__item">Grand Theft Auto IV</span></li>
+          <li><span class="top10__rank">05</span><span class="top10__item">Expedition 33</span></li>
+          <li><span class="top10__rank">06</span><span class="top10__item">S.T.A.L.K.E.R.</span></li>
+          <li><span class="top10__rank">07</span><span class="top10__item">Nier Automata</span></li>
+          <li><span class="top10__rank">08</span><span class="top10__item">Silent Hill 2</span></li>
+          <li><span class="top10__rank">09</span><span class="top10__item">The Last of Us 2</span></li>
+          <li><span class="top10__rank">10</span><span class="top10__item">Hades</span></li>
+        </ol>
+      </section>
+
+    </main>
+
+    <footer class="foot">
+      <span>© <span id="year">2026</span> &nbsp;·&nbsp; mahdi salmani</span>
+      <span class="foot__city">Los Angeles, CA</span>
+    </footer>
+
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.getElementById('themeToggle').addEventListener('click', function () {
+      var root = document.documentElement;
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+    });
+  </script>
+
+</body>
+</html>
